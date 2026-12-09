@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.4
+
+- On Windows the plugin needs no Visual C++ Redistributable any more: the C runtime is built into it.
+- Dependencies updated.
+
 ## 0.3.3
 
 - A page's words can never become a tag, and history, bookmarks and form values read back without escapes.
